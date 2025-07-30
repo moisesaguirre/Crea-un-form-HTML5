@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <title>Document</title>
+</head>
+<body>
+<div class="card text-left ">
+  <div class="card-header">
+    <strong>Payment form example</strong>
+  </div>
+  <div class="card-body">
+            <div class="alert alert-danger" role="alert">
+                Some fields are missing
+            </div>
+
+
+
+<form class="row g-3">
+  <div class="col-md-6">
+      <label for="inputCard" class="form-label" placeholder="Card">Card #</label>
+    <input type="text" class="form-control" placeholder=" XXXXXXXXXXXXXXXXXX" aria-label="inputCard">
+  </div>
+  <div class="col-md-3">
+    <label for="inputcvc" class="form-label">CVC #</label>
+    <input type="text" class="form-control" placeholder=" 0000" aria-label="inputCVC">
+  </div>
+    <div class="col-md-3">
+    <label for="inputAmount" class="form-label">Amount</label>
+        <input type="text" class="form-control" placeholder="Amount" aria-label="inpuAmount">
+  </div>
+
+
+
+  <div class="col-6">
+    <label for="inputFirstName" class="form-label">First name</label>
+    <input type="text" class="form-control" id="inputFirstname">
+  </div>
+  <div class="col-6">
+    <label for="inputLastName" class="form-label">Last Name 2</label>
+    <input type="text" class="form-control" id="inputLastName">
+  </div>
+  <div class="col-md-6">
+    <label for="inputCity" class="form-label">City</label>
+    <input type="text" class="form-control" id="inputCity">
+  </div>
+  <div class="col-md-4">
+    <label for="inputState" class="form-label">State</label>
+    <select id="inputState" class="form-select">
+      <option selected>Pick a state</option>
+      <option>...</option>
+    </select>
+  </div>
+  <div class="col-md-2">
+    <label for="inputZip" class="form-label">Postal Code</label>
+    <input type="text" class="form-control" id="PostalCode">
+  </div>
+  <div class="col-12">
+     </div>
+
+
+  <div class="col-6">
+    <label for="inputWeAccept:" class="form-label">We accept:</label>
+        <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="payment-method" id="mastercard" value="mastercard">
+            <label class="form-check-label" for="mastercard">
+             <i class="fab fa-cc-mastercard"></i>
+            </label>
+        </div>
+        <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="payment-method" id="visa" value="visa">
+            <label class="form-check-label" for="visa">
+             <i class="fab fa-cc-visa"></i>
+            </label>
+        </div>
+        <div class="form-check form-check-inline">
+        <input class="form-check-input" type="radio" name="payment-method" id="DinneClub" value="DinneClub">
+        <label class="form-check-label" for="DinneClub">
+            <i class="fab fa-cc-diners-club"></i>
+           </label>
+        </div>
+        <div class="form-check form-check-inline">
+        <input class="form-check-input" type="radio" name="payment-method" id="Amex" value="Amex">
+        <label class="form-check-label" for="Amex">
+             <i class="fab fa-cc-amex"></i>
+        </label>
+        </div>
+
+  </div>
+<div class="col mb-6">
+  <label for="inputMessage" class="form-label">Message</label>
+  <textarea class="form-control" id="inputMessage" rows="3"></textarea>
+  Add any notes here.
+</div>
+</form>
+  </div>
+
+     <div class="card-footer d-grid gap-2 d-md-flex justify-content-md-end">
+        <button type="button" class="btn btn-secondary">Cancel</button>
+      <button type="button" class="btn btn-primary">Send</button>
+      </div>
+</div>
+
+
+<script defer src="https://use.fontawesome.com/releases/v5.0.8/js/brands.js" integrity="sha384-sCI3dTBIJuqT6AwL++zH7qL8ZdKaHpxU43dDt9SyOzimtQ9eyRhkG3B7KMl6AO19" crossorigin="anonymous"></script>
+<script defer src="https://use.fontawesome.com/releases/v5.0.8/js/fontawesome.js" integrity="sha384-7ox8Q2yzO/uWircfojVuCQOZl+ZZBg2D2J5nkpLqzH1HY0C1dHlTKIbpRz/LG23c" crossorigin="anonymous"></script>
+</body>
+</html>
